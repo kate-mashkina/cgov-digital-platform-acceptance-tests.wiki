@@ -1,4 +1,5 @@
 Infographic
+
        ```gherkin
        Then language toggle is displayed with the href “href"
        Then language toggle is not displayed
